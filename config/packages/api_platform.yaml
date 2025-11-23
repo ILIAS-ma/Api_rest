@@ -1,0 +1,31 @@
+api_platform:
+    title: Lost & Found API
+    version: 1.0.0
+    description: API REST sécurisée avec JWT pour la gestion d'objets perdus et trouvés
+    formats:
+        json: ["application/json"]
+        jsonld: ["application/ld+json"]
+    docs_formats:
+        jsonld: ["application/ld+json"]
+        jsonopenapi: ["application/vnd.openapi+json"]
+        html: ["text/html"]
+    defaults:
+        stateless: true
+        pagination_enabled: true
+        pagination_items_per_page: 20
+        pagination_maximum_items_per_page: 50
+        cache_headers:
+            vary: ["Content-Type", "Authorization", "Origin"]
+        eager_loading:
+            force_eager: false
+            fetch_partial: true
+            max_joins: 5
+        collection:
+            pagination:
+                items_per_page: 20
+                maximum_items_per_page: 50
+        extra_properties:
+            standard_put: true
+            rfc_7807_compliant_errors: true
+    keep_legacy_inflector: false
+    use_symfony_listeners: true

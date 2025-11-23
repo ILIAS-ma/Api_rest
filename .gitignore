@@ -1,0 +1,62 @@
+###> symfony/framework-bundle ###
+/.env.local
+/.env.local.php
+/.env.*.local
+/config/secrets/prod/prod.decrypt.private.php
+/public/bundles/
+/var/
+/vendor/
+###< symfony/framework-bundle ###
+
+###> lexik/jwt-authentication-bundle ###
+/config/jwt/*.pem
+###< lexik/jwt-authentication-bundle ###
+
+###> phpunit/phpunit ###
+/phpunit.xml
+/.phpunit.cache/
+###< phpunit/phpunit ###
+
+###> Environment files ###
+.env
+.env.*
+!.env.example
+###< Environment files ###
+
+###> Node modules ###
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+###< Node modules ###
+
+###> Frontend build ###
+frontend/dist/
+frontend/build/
+frontend/.vite/
+###< Frontend build ###
+
+###> IDE ###
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+###< IDE ###
+
+###> Logs ###
+*.log
+logs/
+###< Logs ###
+
+###> Media uploads (if needed) ###
+# /public/media/
+###< Media uploads ###
+
+###> OS ###
+Thumbs.db
+.DS_Store
+###< OS ###
